@@ -1,59 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277&99": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277&99",
-    "title": "2:25-cv-05042 SHUBERT v. THE COMMISSIONER OF SOCIAL SECURITY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277",
-    "date": "2026-10-30T20:10:57-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:25-cv-05042",
-    "entry_type": "Memorandum and/or Opinion Order",
-    "doc_num": "29"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277&97": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277&97",
-    "title": "2:25-cv-05042 SHUBERT v. THE COMMISSIONER OF SOCIAL SECURITY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643277",
-    "date": "2026-10-30T20:06:52-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:25-cv-05042",
-    "entry_type": "Memorandum and/or Opinion",
-    "doc_num": "28"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833&614": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833&614",
-    "title": "2:24-cv-01895 AMERICAN SOCIETY FOR TESTING AND MATERIALS v. UPCODES, INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833",
-    "date": "2026-10-31T01:12:40-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:24-cv-01895",
-    "entry_type": "Seal Document",
-    "doc_num": "193"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599&409": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599&409",
-    "title": "2:24-cv-04434 C.A. v. VILLANOVA UNIVERSITY et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599",
-    "date": "2026-10-31T00:41:50-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:24-cv-04434",
-    "entry_type": "Seal Document",
-    "doc_num": "123"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599&406": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599&406",
-    "title": "2:24-cv-04434 C.A. v. VILLANOVA UNIVERSITY et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?626599",
-    "date": "2026-10-30T23:43:05-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:24-cv-04434",
-    "entry_type": "Memorandum",
-    "doc_num": "122"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662122&43": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662122&43",
     "title": "5:26-cv-07180 Susquehanna Legal Aid for Adults and Youth et al v. BUCKNELL UNIVERSITY",
@@ -14377,5 +14322,16 @@
     "case_num": "2:24-cr-00023",
     "entry_type": "Sentencing Memorandum",
     "doc_num": "128"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666149&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666149&4",
+    "title": "2:26-cv-09031 DOVBERG v. STRIVE HEALTH, LLC",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666149",
+    "date": "2026-11-29T22:25:56-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09031",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
   }
 }
