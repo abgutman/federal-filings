@@ -1,37 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664981&16": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664981&16",
-    "title": "2:26-cv-08507 SHYLOV et al v. EDLOW et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664981",
-    "date": "2026-11-13T02:07:34-04:00",
-    "group": "civil",
-    "category": "tro",
-    "case_num": "2:26-cv-08507",
-    "entry_type": "Preliminary Injunction",
-    "doc_num": "5"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665345&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665345&3",
-    "title": "2:26-cv-08689 SPRINGSIDE CHESTNUT HILL ACADEMY v. UNITED STATES",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665345",
-    "date": "2026-11-12T22:59:23-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08689",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655976&31": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655976&31",
-    "title": "2:26-cv-03924 MCQUEEN v. BOOHER et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655976",
-    "date": "2026-11-12T21:24:18-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-03924",
-    "entry_type": "Memorandum",
-    "doc_num": "9"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655739&46": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655739&46",
     "title": "2:26-cv-03772 ALSBROOKS v. PHILADELPHIA HOUSING AUTHORITY",
