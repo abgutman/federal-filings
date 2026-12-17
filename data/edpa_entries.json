@@ -472,28 +472,6 @@
     "entry_type": "Memorandum",
     "doc_num": "273"
   },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648218&34": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648218&34",
-    "title": "5:26-cr-00015-1 USA v. HADIDI",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?648218",
-    "date": "2026-11-17T09:51:11-04:00",
-    "group": "criminal",
-    "category": "warrants",
-    "case_num": "5:26-cr-00015",
-    "entry_type": "Warrant Returned Executed",
-    "doc_num": "11"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665534&12": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665534&12",
-    "title": "2:26-cv-08736 TALBERT v. CITY OF PHILADELPHIA et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665534",
-    "date": "2026-11-17T09:46:51-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08736",
-    "entry_type": "Complaint",
-    "doc_num": "1"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665601&4": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665601&4",
     "title": "2:26-cv-08779 PLEMONS v. NOVO NORDISK INC. et al",
@@ -13740,5 +13718,49 @@
     "case_num": "2:26-cr-00172",
     "entry_type": "Plea Agreement",
     "doc_num": "27"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175&26": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175&26",
+    "title": "5:26-cv-07190 HOAGLAND v. LEHIGH VALLEY HEALTH NETWORK, INC.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175",
+    "date": "2026-12-17T09:10:34-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "5:26-cv-07190",
+    "entry_type": "Memorandum and/or Opinion Order",
+    "doc_num": "9"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175&24": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175&24",
+    "title": "5:26-cv-07190 HOAGLAND v. LEHIGH VALLEY HEALTH NETWORK, INC.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662175",
+    "date": "2026-12-17T09:02:45-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "5:26-cv-07190",
+    "entry_type": "Memorandum and/or Opinion",
+    "doc_num": "8"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?635977&729": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?635977&729",
+    "title": "2:25-cr-00144-1 USA v. SALGUERO, et al.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?635977",
+    "date": "2026-12-17T08:47:51-04:00",
+    "group": "criminal",
+    "category": "pleas",
+    "case_num": "2:25-cr-00144",
+    "entry_type": "Plea Agreement",
+    "doc_num": "204"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667244&6": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667244&6",
+    "title": "2:26-cv-09461 KEY v. STABILE et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667244",
+    "date": "2026-12-17T06:42:52-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09461",
+    "entry_type": "Complaint",
+    "doc_num": "1"
   }
 }
