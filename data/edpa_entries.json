@@ -1,26 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665601&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665601&4",
-    "title": "2:26-cv-08779 PLEMONS v. NOVO NORDISK INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665601",
-    "date": "2026-11-17T22:57:28-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08779",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655572&41": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655572&41",
-    "title": "2:26-cv-03720 MAZIE v. META PLATFORMS, INC.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?655572",
-    "date": "2026-11-17T20:47:11-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:26-cv-03720",
-    "entry_type": "Seal",
-    "doc_num": "10"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664325&79": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664325&79",
     "title": "2:26-cv-08171 DOE v. THE JAMES E. BEASLEY SCHOOL OF LAW OF TEMPLE UNIVERSITY et al",
@@ -41,17 +19,6 @@
     "category": "complaints",
     "case_num": "2:26-cv-08741",
     "entry_type": "Complaint",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665602&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665602&3",
-    "title": "2:26-cv-08780 COSBY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665602",
-    "date": "2026-11-17T23:33:16-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08780",
-    "entry_type": "Complaint (Attorney)",
     "doc_num": "1"
   },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?638384&168": {
@@ -13905,5 +13872,49 @@
     "case_num": "5:26-cv-08742",
     "entry_type": "Memorandum and/or Opinion Order",
     "doc_num": "7"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667283&12": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667283&12",
+    "title": "2:26-cv-09532 PANOSSIAN et al v. CITY OF READING PENNSYLVANIA et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667283",
+    "date": "2026-12-17T21:52:32-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09532",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667304&7": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667304&7",
+    "title": "2:26-cv-09542 CROUCH v. NOVO NORDISK INC. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667304",
+    "date": "2026-12-17T21:33:13-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09542",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667303&5": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667303&5",
+    "title": "2:26-cv-09541 Santiago v. GERBER PRODUCTS COMPANY et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667303",
+    "date": "2026-12-17T20:06:09-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09541",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667302&46": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667302&46",
+    "title": "5:26-cr-00636-1 USA v. FRAZER",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667302",
+    "date": "2026-12-17T19:32:24-04:00",
+    "group": "criminal",
+    "category": "indictments",
+    "case_num": "5:26-cr-00636",
+    "entry_type": "Indictment",
+    "doc_num": "11"
   }
 }
