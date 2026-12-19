@@ -1,37 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643766&765": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643766&765",
-    "title": "2:25-cv-05365 UBER TECHNOLOGIES, INC. v. SIMON & SIMON P.C. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?643766",
-    "date": "2026-11-18T21:14:31-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:25-cv-05365",
-    "entry_type": "Memorandum",
-    "doc_num": "275"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?654216&95": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?654216&95",
-    "title": "2:26-cv-03082 MIRRA et al v. BERKLEY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?654216",
-    "date": "2026-11-18T20:20:13-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-03082",
-    "entry_type": "Memorandum",
-    "doc_num": "32"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617890&1812": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617890&1812",
-    "title": "2:23-cr-00215-6 USA v. BROWN, et al.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?617890",
-    "date": "2026-11-18T23:00:37-04:00",
-    "group": "criminal",
-    "category": "sentencing",
-    "case_num": "2:23-cr-00215",
-    "entry_type": "Sentencing Memorandum",
-    "doc_num": "531"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665721&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665721&3",
     "title": "2:26-cv-08839 CHECCHIA v. EQUIFAX INFORMATION SERVICES, LLC",
@@ -13673,6 +13640,28 @@
     "category": "indictments",
     "case_num": "2:26-cr-00638",
     "entry_type": "Indictment",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833&682": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833&682",
+    "title": "2:24-cv-01895 AMERICAN SOCIETY FOR TESTING AND MATERIALS v. UPCODES, INC. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?621833",
+    "date": "2026-12-19T00:01:09-04:00",
+    "group": "civil",
+    "category": "seal",
+    "case_num": "2:24-cv-01895",
+    "entry_type": "Seal",
+    "doc_num": "219"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667409&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667409&4",
+    "title": "2:26-cv-09578 GARCIA v. GREYHOUND LINES, INC. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667409",
+    "date": "2026-12-18T21:36:36-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09578",
+    "entry_type": "Notice of Removal (Attorney)",
     "doc_num": "1"
   }
 }
