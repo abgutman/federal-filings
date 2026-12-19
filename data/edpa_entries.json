@@ -1,48 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665721&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665721&3",
-    "title": "2:26-cv-08839 CHECCHIA v. EQUIFAX INFORMATION SERVICES, LLC",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665721",
-    "date": "2026-11-19T16:28:44-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08839",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665712&5": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665712&5",
-    "title": "2:26-cv-08831 GODEAS v. FMC CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665712",
-    "date": "2026-11-19T16:26:46-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08831",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665719&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665719&3",
-    "title": "2:26-cv-08838 GILLESPIE",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665719",
-    "date": "2026-11-19T16:25:34-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08838",
-    "entry_type": "Complaint (IFP or Government Plaintiff)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644564&95": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644564&95",
-    "title": "5:25-cv-05753 McNair v. PRATT INDUSTRIES, INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644564",
-    "date": "2026-11-19T16:23:09-04:00",
-    "group": "civil",
-    "category": "sanctions",
-    "case_num": "5:25-cv-05753",
-    "entry_type": "Order on Motion for Sanctions",
-    "doc_num": "30"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665738&5": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665738&5",
     "title": "2:26-cv-08848 SIEGRIST v. TRUSIK",
@@ -64,72 +20,6 @@
     "case_num": "2:11-cv-05782",
     "entry_type": "Seal",
     "doc_num": "976"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665731&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665731&4",
-    "title": "2:26-cv-08844 ONITY MORTGAGE CORPORATION v. HILL et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665731",
-    "date": "2026-11-19T17:38:41-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08844",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665716&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665716&4",
-    "title": "2:26-cv-08835 PRICE v. NOVO NORDISK INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665716",
-    "date": "2026-11-19T17:10:11-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08835",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646507&305": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646507&305",
-    "title": "2:25-cv-06607 Kesack et al v. ROBLOX CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646507",
-    "date": "2026-11-19T17:08:11-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:25-cv-06607",
-    "entry_type": "Seal",
-    "doc_num": "104"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665726&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665726&3",
-    "title": "2:26-cv-08842 WHITEMAN v. LIBERTY MUTUAL INSURANCE COMPANY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665726",
-    "date": "2026-11-19T16:56:53-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08842",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646503&271": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646503&271",
-    "title": "5:25-cv-06602 Benson et al v. ROBLOX CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?646503",
-    "date": "2026-11-19T16:52:17-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "5:25-cv-06602",
-    "entry_type": "Seal",
-    "doc_num": "104"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665722&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665722&4",
-    "title": "2:26-cv-08792 GRECIA  v. UNITED STATES OF AMERICA",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665722",
-    "date": "2026-11-19T16:34:06-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08792",
-    "entry_type": "Complaint",
-    "doc_num": "1"
   },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649128&121": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649128&121",
@@ -13243,6 +13133,17 @@
     "group": "civil",
     "category": "complaints",
     "case_num": "2:26-cv-09578",
+    "entry_type": "Notice of Removal (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667411&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667411&4",
+    "title": "2:26-cv-09580 Jones v. Oestreicher et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667411",
+    "date": "2026-12-19T17:01:54-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09580",
     "entry_type": "Notice of Removal (Attorney)",
     "doc_num": "1"
   }
