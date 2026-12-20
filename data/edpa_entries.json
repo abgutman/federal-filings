@@ -1,26 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665738&5": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665738&5",
-    "title": "2:26-cv-08848 SIEGRIST v. TRUSIK",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665738",
-    "date": "2026-11-19T21:50:59-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08848",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3334": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3334",
-    "title": "2:11-cv-05782 JOHNSON et al v. SMITHKLINE BEECHAM CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893",
-    "date": "2026-11-19T20:32:07-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:11-cv-05782",
-    "entry_type": "Seal",
-    "doc_num": "976"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649128&121": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?649128&121",
     "title": "2:26-cv-00598 BRUN v. ADELPHI RESEARCH BY DESIGN LLC et al",
