@@ -10,94 +10,6 @@
     "entry_type": "Memorandum",
     "doc_num": "43"
   },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?627733&265": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?627733&265",
-    "title": "5:24-cv-05018 ROSENBERGER v. SUPPORTS COORDINATION GROUP LLC",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?627733",
-    "date": "2026-11-21T00:38:45-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "5:24-cv-05018",
-    "entry_type": "Memorandum",
-    "doc_num": "99"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434&140": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434&140",
-    "title": "2:26-cv-01260 SWITZER v. ROBLOX CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434",
-    "date": "2026-11-20T20:39:55-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:26-cv-01260",
-    "entry_type": "Seal",
-    "doc_num": "54"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?587917&452": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?587917&452",
-    "title": "2:21-cv-03643 Malone v. UNITED PARCEL SERVICE, INC.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?587917",
-    "date": "2026-11-20T20:37:43-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:21-cv-03643",
-    "entry_type": "Memorandum",
-    "doc_num": "160"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665753&12": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665753&12",
-    "title": "2:26-cv-08851 Diaz et al v. BIMBO BAKERIES U.S.A., INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665753",
-    "date": "2026-11-20T20:24:45-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08851",
-    "entry_type": "Notice of Removal (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665825&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665825&3",
-    "title": "2:26-cv-08879 Benz v. CORA SERVICES INC.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665825",
-    "date": "2026-11-20T19:50:21-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08879",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659907&137": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659907&137",
-    "title": "2:26-cv-05915 JAHANBAKHSH v. GREYSTAR MANAGEMENT SERVICES, LLC et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659907",
-    "date": "2026-11-20T19:45:43-04:00",
-    "group": "civil",
-    "category": "sanctions",
-    "case_num": "2:26-cv-05915",
-    "entry_type": "Sanctions",
-    "doc_num": "50"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434&136": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434&136",
-    "title": "2:26-cv-01260 SWITZER v. ROBLOX CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650434",
-    "date": "2026-11-20T19:33:06-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:26-cv-01260",
-    "entry_type": "Seal",
-    "doc_num": "52"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665780&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665780&4",
-    "title": "2:26-cv-08862 BASF CORPORATION v. UNITED AUTO COLLISION INC.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665780",
-    "date": "2026-11-20T19:31:38-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08862",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662122&76": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?662122&76",
     "title": "5:26-cv-07180 Susquehanna Legal Aid for Adults and Youth et al v. BUCKNELL UNIVERSITY",
@@ -12694,6 +12606,17 @@
     "category": "complaints",
     "case_num": "2:26-cv-09580",
     "entry_type": "Notice of Removal (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667415&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667415&4",
+    "title": "2:26-cv-09584 Miller v. CATALANO et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667415",
+    "date": "2026-12-20T22:36:54-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09584",
+    "entry_type": "Complaint (Attorney)",
     "doc_num": "1"
   }
 }
