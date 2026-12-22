@@ -13146,5 +13146,16 @@
     "case_num": "2:26-cv-09613",
     "entry_type": "Complaint (Attorney)",
     "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666886&27": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666886&27",
+    "title": "2:26-cv-09365 CAAL-CAAL v. CRUZ et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666886",
+    "date": "2026-12-22T00:19:49-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:26-cv-09365",
+    "entry_type": "Memorandum",
+    "doc_num": "7"
   }
 }
