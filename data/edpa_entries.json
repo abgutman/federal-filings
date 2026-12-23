@@ -1,15 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665830&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665830&3",
-    "title": "2:26-cv-08884 WILSON",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665830",
-    "date": "2026-11-22T21:58:58-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08884",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3375": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3375",
     "title": "2:11-cv-05782 JOHNSON et al v. SMITHKLINE BEECHAM CORPORATION et al",
@@ -14025,6 +14014,50 @@
     "category": "complaints",
     "case_num": "2:26-cv-09637",
     "entry_type": "Complaint",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667584&11": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667584&11",
+    "title": "2:26-cv-09658 ARTHUR J. GALLAGHER & CO., INC. v. STOUDT et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667584",
+    "date": "2026-12-22T22:34:57-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09658",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667583&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667583&4",
+    "title": "2:26-cv-09657 AMAERLD v. BUREAU OF PRISONS et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667583",
+    "date": "2026-12-22T22:15:11-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09657",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667582&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667582&4",
+    "title": "2:26-cv-09656 King v. RATCHFORD LAW GROUP, P.C. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667582",
+    "date": "2026-12-22T21:04:14-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09656",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667581&7": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667581&7",
+    "title": "2:26-cv-09655 VASQUEZ v. RODRIGUES et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667581",
+    "date": "2026-12-22T20:38:21-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09655",
+    "entry_type": "Notice of Removal (Attorney)",
     "doc_num": "1"
   }
 }
