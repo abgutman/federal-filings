@@ -1,48 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3375": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3375",
-    "title": "2:11-cv-05782 JOHNSON et al v. SMITHKLINE BEECHAM CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893",
-    "date": "2026-11-24T00:45:17-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:11-cv-05782",
-    "entry_type": "Seal",
-    "doc_num": "995"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3371": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893&3371",
-    "title": "2:11-cv-05782 JOHNSON et al v. SMITHKLINE BEECHAM CORPORATION et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?438893",
-    "date": "2026-11-24T00:30:16-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:11-cv-05782",
-    "entry_type": "Seal",
-    "doc_num": "993"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659079&87": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659079&87",
-    "title": "2:26-cv-05505 COASTAL SUNBELT PRODUCE, LLC v. SUNNY DELL SPECIALTY, LLC et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?659079",
-    "date": "2026-11-23T22:11:11-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-05505",
-    "entry_type": "Memorandum",
-    "doc_num": "31"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665673&27": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665673&27",
-    "title": "2:26-cv-08817 GUERRA-ALVAREZ v. CRUZ et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665673",
-    "date": "2026-11-23T20:22:46-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-08817",
-    "entry_type": "Memorandum",
-    "doc_num": "7"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665957&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665957&3",
     "title": "2:26-cv-08947 LT, AN ADULT INDIVIDUAL v. TRANS UNION LLC",
@@ -13805,5 +13761,115 @@
     "case_num": "2:26-cv-00969",
     "entry_type": "Memorandum and/or Opinion",
     "doc_num": "26"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&549": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&549",
+    "title": "2:25-cv-00585 RADIAL, INC. v. Bath & Body Works Direct, Inc. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054",
+    "date": "2026-12-24T00:21:56-04:00",
+    "group": "civil",
+    "category": "seal",
+    "case_num": "2:25-cv-00585",
+    "entry_type": "Seal",
+    "doc_num": "198"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658426&67": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658426&67",
+    "title": "2:26-cv-05142 Pugh v. LAVERTY et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?658426",
+    "date": "2026-12-23T21:32:39-04:00",
+    "group": "civil",
+    "category": "show_cause",
+    "case_num": "2:26-cv-05142",
+    "entry_type": "Order to Show Cause",
+    "doc_num": "20"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&391": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&391",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:45:02-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion Order",
+    "doc_num": "157"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667667&3": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667667&3",
+    "title": "2:26-cv-09696 Fata v. Commissioner of Social Security",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667667",
+    "date": "2026-12-23T20:43:18-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09696",
+    "entry_type": "Complaint (IFP or Government Plaintiff)",
+    "doc_num": "1"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&389": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&389",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:42:58-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion",
+    "doc_num": "156"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&387": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&387",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:37:33-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion Order",
+    "doc_num": "155"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&385": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&385",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:35:27-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion",
+    "doc_num": "154"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&383": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&383",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:33:15-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion Order",
+    "doc_num": "153"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&381": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784&381",
+    "title": "2:23-cv-00828 MAYOR AND CITY COUNCIL OF BALTIMORE v. MERCK  SHARP & DOHME CORP.",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?606784",
+    "date": "2026-12-23T20:31:14-04:00",
+    "group": "civil",
+    "category": "opinions",
+    "case_num": "2:23-cv-00828",
+    "entry_type": "Memorandum and/or Opinion",
+    "doc_num": "152"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667666&7": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667666&7",
+    "title": "2:26-cv-09695 WYATT v. MAIN LINE HEALTH, INC. et al",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667666",
+    "date": "2026-12-23T20:23:03-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:26-cv-09695",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
   }
 }
