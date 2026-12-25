@@ -1,48 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666008&5": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666008&5",
-    "title": "2:26-cv-08982 REID v. PACKAGING COORDINATORS INC. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666008",
-    "date": "2026-11-24T23:58:00-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08982",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666007&8": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666007&8",
-    "title": "2:26-cv-08981 COLEMAN v. 600 PAOLI POINTE DRIVE OPERATIONS LLC et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666007",
-    "date": "2026-11-24T23:31:37-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-08981",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429&24": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429&24",
-    "title": "2:26-cv-08206 CALLOWAY v. THE HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429",
-    "date": "2026-11-24T22:58:43-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-08206",
-    "entry_type": "Memorandum and/or Opinion Order",
-    "doc_num": "8"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429&22": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429&22",
-    "title": "2:26-cv-08206 CALLOWAY v. THE HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?664429",
-    "date": "2026-11-24T22:56:08-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-08206",
-    "entry_type": "Memorandum and/or Opinion",
-    "doc_num": "7"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666087&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666087&3",
     "title": "2:26-cv-09013 Samuels-Bey v. CITY OF PHILADELPHIA",
