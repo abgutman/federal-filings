@@ -1,37 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?599817&628": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?599817&628",
-    "title": "2:22-cv-03253 COMMONWEALTH OF PENNSYLVANIA et al v. MARINER FINANCE, LLC",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?599817",
-    "date": "2026-11-25T21:34:54-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:22-cv-03253",
-    "entry_type": "Seal",
-    "doc_num": "217"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132&428": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132&428",
-    "title": "2:25-cr-00432-3 USA v. JACKSON et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132",
-    "date": "2026-11-25T20:18:30-04:00",
-    "group": "criminal",
-    "category": "forfeiture",
-    "case_num": "2:25-cr-00432",
-    "entry_type": "Judgment of Forfeiture",
-    "doc_num": "96"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644131&426": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644131&426",
-    "title": "2:25-cr-00432-2 USA v. JACKSON et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644131",
-    "date": "2026-11-25T20:16:44-04:00",
-    "group": "criminal",
-    "category": "forfeiture",
-    "case_num": "2:25-cr-00432",
-    "entry_type": "Judgment of Forfeiture",
-    "doc_num": "95"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666126&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666126&3",
     "title": "5:26-cv-08991 ANDREWS",
