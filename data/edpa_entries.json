@@ -54,17 +54,6 @@
     "entry_type": "Complaint (Attorney)",
     "doc_num": "1"
   },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666077&7": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666077&7",
-    "title": "2:26-cv-09002 DAVILA et al v. PROGRESSIVE ADVANCE INSURANCE COMPANY",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666077",
-    "date": "2026-11-27T09:41:11-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-09002",
-    "entry_type": "Notice of Removal (Attorney)",
-    "doc_num": "1"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650785&85": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650785&85",
     "title": "2:26-cv-01413 Equity Sales Finance, Inc. v. GLANZBERG et al",
