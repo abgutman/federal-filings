@@ -1,59 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666126&3": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666126&3",
-    "title": "5:26-cv-08991 ANDREWS",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666126",
-    "date": "2026-11-27T11:18:58-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "5:26-cv-08991",
-    "entry_type": "Complaint",
-    "doc_num": "1"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665820&30": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665820&30",
-    "title": "2:26-cv-08873 JOHNSON et al v. PROGRESSIVE ADVANCED INSURANCE COMPANY et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665820",
-    "date": "2026-11-27T10:58:50-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-08873",
-    "entry_type": "Memorandum",
-    "doc_num": "8"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650673&73": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650673&73",
-    "title": "2:26-cv-01318 TOGBOR v. PNC BANK",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650673",
-    "date": "2026-11-27T10:29:15-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-01318",
-    "entry_type": "Memorandum",
-    "doc_num": "26"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645525&116": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645525&116",
-    "title": "2:25-cv-06131 KAKOU v. SANTANDER CONSUMER USA, INC.",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?645525",
-    "date": "2026-11-27T10:25:26-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:25-cv-06131",
-    "entry_type": "Memorandum",
-    "doc_num": "36"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666125&4": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666125&4",
-    "title": "2:26-cv-09025 LLOYD v. ELI LILLY AND COMPANY et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666125",
-    "date": "2026-11-27T10:25:23-04:00",
-    "group": "civil",
-    "category": "complaints",
-    "case_num": "2:26-cv-09025",
-    "entry_type": "Complaint (Attorney)",
-    "doc_num": "1"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650785&85": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?650785&85",
     "title": "2:26-cv-01413 Equity Sales Finance, Inc. v. GLANZBERG et al",
@@ -64,50 +9,6 @@
     "case_num": "2:26-cv-01413",
     "entry_type": "Response to Order to Show Cause",
     "doc_num": "18"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901&34": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901&34",
-    "title": "2:26-mj-02188-1 USA v. STROUP",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901",
-    "date": "2026-11-27T15:00:20-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:26-mj-02188",
-    "entry_type": "Order on Motion to Unseal Document",
-    "doc_num": "10"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901&31": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901&31",
-    "title": "2:26-mj-02188-1 USA v. STROUP",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?665901",
-    "date": "2026-11-27T14:59:16-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:26-mj-02188",
-    "entry_type": "Unseal Document",
-    "doc_num": ""
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696&41": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696&41",
-    "title": "2:26-cv-04265 PENA PORTILLO v. ANGELUCCI et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696",
-    "date": "2026-11-27T14:58:39-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-04265",
-    "entry_type": "Memorandum and/or Opinion Order",
-    "doc_num": "12"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696&39": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696&39",
-    "title": "2:26-cv-04265 PENA PORTILLO v. ANGELUCCI et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?656696",
-    "date": "2026-11-27T14:55:22-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:26-cv-04265",
-    "entry_type": "Memorandum and/or Opinion",
-    "doc_num": "11"
   },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666147&5": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666147&5",
