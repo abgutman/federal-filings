@@ -12672,5 +12672,16 @@
     "case_num": "2:25-cv-00585",
     "entry_type": "Memorandum",
     "doc_num": "204"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?559805&428": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?559805&428",
+    "title": "2:19-cv-03291 VOSPER et al v. MONSANTO COMPANY",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?559805",
+    "date": "2026-12-29T00:41:42-04:00",
+    "group": "civil",
+    "category": "seal",
+    "case_num": "2:19-cv-03291",
+    "entry_type": "Seal",
+    "doc_num": "150"
   }
 }
