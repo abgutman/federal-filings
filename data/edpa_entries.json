@@ -802,17 +802,6 @@
     "entry_type": "Sentencing Memorandum",
     "doc_num": "19"
   },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132&448": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132&448",
-    "title": "2:25-cr-00432-3 USA v. JACKSON et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?644132",
-    "date": "2026-12-02T08:27:21-04:00",
-    "group": "criminal",
-    "category": "sentencing",
-    "case_num": "2:25-cr-00432",
-    "entry_type": "Sentencing Memorandum",
-    "doc_num": "104"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666480&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666480&3",
     "title": "2:26-cv-09185 ABU KAR v. EDLOW",
