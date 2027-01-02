@@ -1,26 +1,4 @@
 {
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&442": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054&442",
-    "title": "2:25-cv-00585 RADIAL, INC. v. Bath & Body Works Direct, Inc. et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?633054",
-    "date": "2026-12-03T00:35:19-04:00",
-    "group": "civil",
-    "category": "seal",
-    "case_num": "2:25-cv-00585",
-    "entry_type": "Seal",
-    "doc_num": "155"
-  },
-  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622191&137": {
-    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622191&137",
-    "title": "2:24-cv-02049 WALTON v. MCCARTHY et al",
-    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?622191",
-    "date": "2026-12-02T22:42:26-04:00",
-    "group": "civil",
-    "category": "opinions",
-    "case_num": "2:24-cv-02049",
-    "entry_type": "Memorandum",
-    "doc_num": "50"
-  },
   "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666480&3": {
     "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?666480&3",
     "title": "2:26-cv-09185 ABU KAR v. EDLOW",
@@ -12650,5 +12628,16 @@
     "case_num": "2:24-cr-00219",
     "entry_type": "Sentencing Memorandum",
     "doc_num": "428"
+  },
+  "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667889&4": {
+    "guid": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667889&4",
+    "title": "2:27-cv-00001 Drager",
+    "link": "https://ecf.paed.uscourts.gov/cgi-bin/DktRpt.pl?667889",
+    "date": "2027-01-01T23:58:54-04:00",
+    "group": "civil",
+    "category": "complaints",
+    "case_num": "2:27-cv-00001",
+    "entry_type": "Complaint (Attorney)",
+    "doc_num": "1"
   }
 }
